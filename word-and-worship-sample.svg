@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="2000" viewBox="0 0 1600 2000" role="img" aria-labelledby="title description">
+  <title id="title">Sample Word and Worship programme flyer</title>
+  <desc id="description">An original abstract navy and gold flyer marked as a fictional concept, not a scheduled church event.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b2940"/>
+      <stop offset=".52" stop-color="#0b1019"/>
+      <stop offset="1" stop-color="#090b12"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#d5aa5e" stop-opacity=".48"/>
+      <stop offset="1" stop-color="#d5aa5e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#ba9250"/>
+      <stop offset=".5" stop-color="#f0d28e"/>
+      <stop offset="1" stop-color="#c39a55"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="2000" fill="url(#background)"/>
+  <ellipse cx="1020" cy="820" rx="590" ry="540" fill="url(#glow)"/>
+  <g fill="none" stroke="#e8c982" stroke-opacity=".5">
+    <ellipse cx="810" cy="920" rx="520" ry="220" transform="rotate(-30 810 920)"/>
+    <ellipse cx="810" cy="920" rx="260" ry="540" transform="rotate(33 810 920)" stroke-opacity=".26"/>
+    <circle cx="810" cy="920" r="290" stroke-opacity=".2"/>
+  </g>
+  <rect x="70" y="70" width="1460" height="1860" fill="none" stroke="#d3ae67" stroke-opacity=".48"/>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text x="800" y="250" fill="#f0d28e" font-size="29" letter-spacing="12">HOLY GHOST REFINING HOUSE</text>
+    <text x="800" y="332" fill="#aeb6c4" font-size="24" letter-spacing="10">INTERNATIONAL CHURCH</text>
+    <text x="800" y="1060" fill="#f5f2eb" font-size="126" font-weight="300" letter-spacing="3">WORD</text>
+    <text x="800" y="1200" fill="url(#gold)" font-size="105" font-weight="300" letter-spacing="1">&amp; WORSHIP</text>
+    <path d="M470 1280h660" stroke="#d3ae67" stroke-opacity=".7"/>
+    <text x="800" y="1370" fill="#e1dccf" font-size="31" letter-spacing="5">PURPOSE · POWER · KINGDOM IMPACT</text>
+    <text x="800" y="1700" fill="#f0d28e" font-size="26" letter-spacing="8">ILLUSTRATIVE SAMPLE · NOT A SCHEDULED EVENT</text>
+    <text x="800" y="1760" fill="#aeb6c4" font-size="21" letter-spacing="4">FICTIONAL DATE AND VENUE — CONFIRM BEFORE USE</text>
+  </g>
+</svg>
